@@ -1,0 +1,16 @@
+[server]
+# 允许外部访问
+headless = true
+address = "0.0.0.0"
+port = 8501
+# 禁用跨域限制
+enableCORS = true
+enableXsrfProtection = true
+# 超时设置
+maxUploadSize = 200
+
+[logger]
+level = "info"
+
+[browser]
+gatherUsageStats = false
