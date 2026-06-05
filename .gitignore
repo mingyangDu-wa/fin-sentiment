@@ -8,7 +8,7 @@ dist/
 *.db
 
 # IDE
-.vscode/settings.json
+settings.json
 
 # Environment
 .env
